@@ -1,0 +1,16 @@
+[
+  {
+    "Datetime": "1755114313",
+    "DstMetadata": "{\"DwgVersion\":\"AutoCAD 2018\"}",
+    "DstPath": "C:\\Users\\USUARIO\\Documents\\autocad juan\\Dibujo3d.dwg",
+    "DstType": "dwg",
+    "DstVersionId": "{988AD701-E184-AB4E-A145-5DBE8B88D831}",
+    "Op": "NEW",
+    "Product": "AutoCAD 2024",
+    "SrcMetadata": "{\"DwgVersion\":\"AutoCAD 2018\",\"dbmod\":23}",
+    "SrcPath": "C:\\Users\\USUARIO\\AppData\\Local\\Autodesk\\AutoCAD 2024\\R24.3\\esp\\Template\\acadiso.dwt",
+    "SrcType": "dwg",
+    "SrcVersionId": "",
+    "Username": "luis more"
+  }
+]

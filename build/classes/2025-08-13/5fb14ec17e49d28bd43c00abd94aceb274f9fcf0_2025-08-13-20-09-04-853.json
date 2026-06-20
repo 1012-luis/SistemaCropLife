@@ -1,0 +1,16 @@
+[
+  {
+    "Datetime": "1755115742",
+    "DstMetadata": "{\"DwgVersion\":\"AutoCAD 2018\"}",
+    "DstPath": "C:\\Users\\USUARIO\\Documents\\autocad juan\\Dibujo3dplano.dwg",
+    "DstType": "dwg",
+    "DstVersionId": "{06464DEA-EB47-8242-BC75-39D075B0BA39}",
+    "Op": "SAVEAS",
+    "Product": "AutoCAD 2024",
+    "SrcMetadata": "{\"DwgVersion\":\"AutoCAD 2018\",\"dbmod\":29}",
+    "SrcPath": "C:\\Users\\USUARIO\\Documents\\autocad juan\\Dibujo3d.dwg",
+    "SrcType": "dwg",
+    "SrcVersionId": "{DC376FFF-5C1C-A44E-B420-BB126F1FDA4B}",
+    "Username": "luis more"
+  }
+]

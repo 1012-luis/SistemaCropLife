@@ -1,0 +1,16 @@
+[
+  {
+    "Datetime": "1755113601",
+    "DstMetadata": "",
+    "DstPath": "C:\\Users\\USUARIO\\Documents\\autocad juan\\Dibujo1.dwg",
+    "DstType": "dwg",
+    "DstVersionId": "{9A53802A-F05E-2D45-A46F-F08D56B74A40}",
+    "Op": "PUBLISH",
+    "Product": "AutoCAD 2024",
+    "SrcMetadata": "{\"PublishLayout\":\"Model\",\"PublishOutput\":\"C:\\\\Users\\\\USUARIO\\\\Documents\\\\autocad juan\\\\Dibujo1-Modelo.pdf\"}",
+    "SrcPath": "C:\\Users\\USUARIO\\Documents\\autocad juan\\Dibujo1.dwg",
+    "SrcType": "dwg",
+    "SrcVersionId": "{9A53802A-F05E-2D45-A46F-F08D56B74A40}",
+    "Username": "luis more"
+  }
+]

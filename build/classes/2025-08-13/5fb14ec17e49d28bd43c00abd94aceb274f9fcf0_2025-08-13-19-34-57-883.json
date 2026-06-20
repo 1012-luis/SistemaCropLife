@@ -1,0 +1,16 @@
+[
+  {
+    "Datetime": "1755113697",
+    "DstMetadata": "{\"DwgVersion\":\"AutoCAD 2018\"}",
+    "DstPath": "C:\\Users\\USUARIO\\Documents\\autocad juan\\plano 2d.dwg",
+    "DstType": "dwg",
+    "DstVersionId": "{40776660-CE41-F143-B13F-C10AC8115DA5}",
+    "Op": "NEW",
+    "Product": "AutoCAD 2024",
+    "SrcMetadata": "{\"dbmod\":21}",
+    "SrcPath": "C:\\Users\\USUARIO\\AppData\\Local\\Autodesk\\AutoCAD 2024\\R24.3\\esp\\Template\\acadiso.dwt",
+    "SrcType": "dwg",
+    "SrcVersionId": "",
+    "Username": "luis more"
+  }
+]
